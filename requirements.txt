@@ -1,0 +1,28 @@
+# Core data stack
+pandas
+numpy
+scipy
+
+# Plotting
+matplotlib
+seaborn
+
+# File formats (openpyxl = .xlsx, pyarrow = parquet/feather)
+openpyxl
+pyarrow
+
+# Modeling used in the book
+statsmodels
+scikit-learn
+lifelines
+
+# Speed and misc used in the book
+numba
+regex
+wget
+pandas-datareader
+
+# Running # %% cells and notebooks in VS Code
+ipython
+ipykernel
+jupyter

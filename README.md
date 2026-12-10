@@ -133,3 +133,8 @@ You can also checkout my [talks](http://chendaniely.github.io/talks/) page for o
     - http://www.cs.columbia.edu/~amueller/comsw4995s18/schedule/
 - Scipy 2017 list of tutorial/talks/links: https://github.com/chendaniely/scipy_2017_notes
 - Titus Brown's "Data Intensive Biology" Training page: http://dib-training.readthedocs.io/en/pub/
+
+# Setting up Virtual Environment
+
+source .venv/bin/activate  
+uv pip install -r requirements.txt
